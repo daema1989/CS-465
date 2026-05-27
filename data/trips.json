@@ -1,0 +1,52 @@
+[
+  {
+    "code": "GALR210414",
+    "name": "Galapagos Islands",
+    "length": "4 nights / 5 days",
+    "start": "2021-04-14T08:00:00Z",
+    "resort": "Galapagos Island Tour",
+    "perPerson": "2199.00",
+    "image": "galapagos.jpg",
+    "description": "Galapagos Islands: Explore the islands that captivated Charles Darwin. See exotic wildlife up close, snorkel in crystal-clear waters, and hike volcanic landscapes."
+  },
+  {
+    "code": "BALI210415",
+    "name": "Bali",
+    "length": "5 nights / 6 days",
+    "start": "2021-04-15T08:00:00Z",
+    "resort": "Bali Luxury Resort",
+    "perPerson": "1799.00",
+    "image": "bali.jpg",
+    "description": "Bali: Discover the Island of the Gods. Enjoy lush rice terraces, sacred temples, world-class surf, and vibrant local culture in this tropical paradise."
+  },
+  {
+    "code": "ECOS210416",
+    "name": "Ecuador Cloud Forest",
+    "length": "3 nights / 4 days",
+    "start": "2021-04-16T08:00:00Z",
+    "resort": "Cloud Forest Retreat",
+    "perPerson": "1299.00",
+    "image": "ecuador.jpg",
+    "description": "Ecuador Cloud Forest: Trek through misty cloud forests teeming with biodiversity. Spot rare orchids, hummingbirds, and breathtaking Andean scenery."
+  },
+  {
+    "code": "PORT210417",
+    "name": "Portugal",
+    "length": "6 nights / 7 days",
+    "start": "2021-04-17T08:00:00Z",
+    "resort": "Lisbon Heritage Hotel",
+    "perPerson": "2499.00",
+    "image": "portugal.jpg",
+    "description": "Portugal: Wander cobblestone streets, savor fresh seafood, and explore Moorish castles in one of Europe's most charming and affordable destinations."
+  },
+  {
+    "code": "COST210418",
+    "name": "Costa Rica",
+    "length": "4 nights / 5 days",
+    "start": "2021-04-18T08:00:00Z",
+    "resort": "Rainforest Eco Lodge",
+    "perPerson": "1599.00",
+    "image": "costarica.jpg",
+    "description": "Costa Rica: Experience Pura Vida in the tropics. Zip-line through rainforests, relax on Pacific beaches, and encounter toucans and sloths in their natural habitat."
+  }
+]
