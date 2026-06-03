@@ -1,52 +1,32 @@
 [
-  {
-    "code": "GALR210414",
-    "name": "Galapagos Islands",
-    "length": "4 nights / 5 days",
-    "start": "2021-04-14T08:00:00Z",
-    "resort": "Galapagos Island Tour",
-    "perPerson": "2199.00",
-    "image": "reef1.jpg",
-    "description": "Galapagos Islands: Explore the islands that captivated Charles Darwin. See exotic wildlife up close and snorkel in crystal-clear waters."
-  },
-  {
-    "code": "BALI210415",
-    "name": "Bali",
-    "length": "5 nights / 6 days",
-    "start": "2021-04-15T08:00:00Z",
-    "resort": "Bali Luxury Resort",
-    "perPerson": "1799.00",
-    "image": "kayak.jpg",
-    "description": "Bali: Discover the Island of the Gods. Enjoy lush rice terraces, sacred temples, and world-class surf."
-  },
-  {
-    "code": "ECOS210416",
-    "name": "Ecuador Cloud Forest",
-    "length": "3 nights / 4 days",
-    "start": "2021-04-16T08:00:00Z",
-    "resort": "Cloud Forest Retreat",
-    "perPerson": "1299.00",
-    "image": "reef2.jpg",
-    "description": "Ecuador Cloud Forest: Trek through misty cloud forests teeming with biodiversity and breathtaking Andean scenery."
-  },
-  {
-    "code": "PORT210417",
-    "name": "Portugal",
-    "length": "6 nights / 7 days",
-    "start": "2021-04-17T08:00:00Z",
-    "resort": "Lisbon Heritage Hotel",
-    "perPerson": "2499.00",
-    "image": "sea-sound.jpg",
-    "description": "Portugal: Wander cobblestone streets, savor fresh seafood, and explore Moorish castles in one of Europe's most charming destinations."
-  },
-  {
-    "code": "COST210418",
-    "name": "Costa Rica",
-    "length": "4 nights / 5 days",
-    "start": "2021-04-18T08:00:00Z",
-    "resort": "Rainforest Eco Lodge",
-    "perPerson": "1599.00",
-    "image": "dive-site.png",
-    "description": "Costa Rica: Experience Pura Vida in the tropics. Zip-line through rainforests and relax on Pacific beaches."
-  }
+    {
+        "code": "GALR210214",
+        "name": "Gale Reef",
+        "length": "4 nights / 5 days",
+        "start": "2021-02-14T08:00:00Z",
+        "resort": "Emerald Bay, 3 stars",
+        "perPerson": "799.00",
+        "image": "reef1.jpg",
+        "description": "<p>Gale Reef description.</p>"
+    },
+    {
+        "code": "DAWR210315",
+        "name": "Dawson's Reef",
+        "length": "4 nights / 5 days",
+        "start": "2021-03-15T08:00:00Z",
+        "resort": "Blue Lagoon, 4 stars",
+        "perPerson": "1199.00",
+        "image": "reef2.jpg",
+        "description": "<p>Dawson's Reef description.</p>"
+    },
+    {
+        "code": "CLAR210621",
+        "name": "Claire's Reef",
+        "length": "4 nights / 5 days",
+        "start": "2021-06-21T08:00:00Z",
+        "resort": "Coral Sands, 5 stars",
+        "perPerson": "1999.00",
+        "image": "reef3.jpg",
+        "description": "<p>Claire's Reef description.</p>"
+    }
 ]
