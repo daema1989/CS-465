@@ -11,6 +11,6 @@
         </p>
         <p class="card-text" [innerHTML]="trip.description">
         </p>
-        <button type="button" class="btn btn-secondary" (click)="editTrip()">Edit</button>
+        <button *ngIf="isLoggedIn()" type="button" class="btn btn-secondary" (click)="editTrip()">Edit</button>
     </div>
 </div>
