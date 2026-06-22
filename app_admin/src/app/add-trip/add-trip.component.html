@@ -1,0 +1,44 @@
+<h2>Add Trip</h2>
+<form [formGroup]="addForm" (ngSubmit)="saveTrip()">
+    <div class="mb-3">
+        <label for="code" class="form-label">Code</label>
+        <input type="text" class="form-control" id="code" formControlName="code">
+        <div *ngIf="submitted && formValues['code'].errors" class="text-danger">Code is required</div>
+    </div>
+    <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" formControlName="name">
+        <div *ngIf="submitted && formValues['name'].errors" class="text-danger">Name is required</div>
+    </div>
+    <div class="mb-3">
+        <label for="length" class="form-label">Length</label>
+        <input type="text" class="form-control" id="length" formControlName="length">
+        <div *ngIf="submitted && formValues['length'].errors" class="text-danger">Length is required</div>
+    </div>
+    <div class="mb-3">
+        <label for="start" class="form-label">Start Date</label>
+        <input type="text" class="form-control" id="start" formControlName="start" placeholder="YYYY-MM-DDTHH:mm:ssZ">
+        <div *ngIf="submitted && formValues['start'].errors" class="text-danger">Start date is required</div>
+    </div>
+    <div class="mb-3">
+        <label for="resort" class="form-label">Resort</label>
+        <input type="text" class="form-control" id="resort" formControlName="resort">
+        <div *ngIf="submitted && formValues['resort'].errors" class="text-danger">Resort is required</div>
+    </div>
+    <div class="mb-3">
+        <label for="perPerson" class="form-label">Per Person Price</label>
+        <input type="text" class="form-control" id="perPerson" formControlName="perPerson">
+        <div *ngIf="submitted && formValues['perPerson'].errors" class="text-danger">Price is required</div>
+    </div>
+    <div class="mb-3">
+        <label for="image" class="form-label">Image Filename</label>
+        <input type="text" class="form-control" id="image" formControlName="image">
+        <div *ngIf="submitted && formValues['image'].errors" class="text-danger">Image is required</div>
+    </div>
+    <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <textarea class="form-control" id="description" formControlName="description"></textarea>
+        <div *ngIf="submitted && formValues['description'].errors" class="text-danger">Description is required</div>
+    </div>
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>
